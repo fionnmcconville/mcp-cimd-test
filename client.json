@@ -1,0 +1,6 @@
+{
+  "client_id": "https://cdn.jsdelivr.net/gh/fionnmcconville/mcp-cimd-test@main/client.json",
+  "client_name": "Fionn's MCP test client",
+  "redirect_uris": ["https://oauth.invalid/cb"],
+  "token_endpoint_auth_method": "none"
+}
